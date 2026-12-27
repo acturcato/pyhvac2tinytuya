@@ -56,6 +56,7 @@ b64 = convert2b64('Daikin', 'DAIKIN216 protocol', True, 'cool', 21, 'auto')
 # Convert to 'head/key' pair
 head, key = convert2headkey('Daikin', 'DAIKIN216 protocol', False, 'cool', 21, 'auto')
 
+  
 # Send the code to IR-Blaster
 from tinytuya.Contrib import IRRemoteControlDevice
 
