@@ -6,10 +6,6 @@ Create the application directory:
 mkdir myApp
 cd myApp
 ```
-Download **all files** from 'pyhvac2tinytuya' repository to created directory.
-```
-git clone https://github.com/acturcato/pyhvac2tinytuya.git
-```
 Create the environment:
 ```
 python -m venv env
@@ -17,6 +13,10 @@ python -m venv env
 Activate the environment:
 ```
 source ./env/bin/activate
+```
+Download **all files** from 'pyhvac2tinytuya' repository to the created directory.
+```
+git clone https://github.com/acturcato/pyhvac2tinytuya.git
 ```
 Install the library:
 ```
