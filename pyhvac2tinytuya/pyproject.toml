@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyhvac2tinytuya"
-version = "0.1.0"
+version = "0.1.1"
 description = "Direct generating IR codes for various A/C devices from 'pyhvac' to 'tinytuya' libraries."
 readme = "README.md"
 license = "MIT"
@@ -12,7 +12,7 @@ authors = [{ name = "Afonso Turcato", email = "acturcato@gmail.com" }]
 requires-python = ">=3.9"
 dependencies = [
   "pyhvac>=0.2.0",
-  "tinytuya>=1.22.0"
+  "tinytuya>=1.22.1"
 ]
 classifiers = [
     "Programming Language :: Python :: 3",
